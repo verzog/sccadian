@@ -2,7 +2,7 @@
 Theme Name: SCCA
 Description: Block theme for the Skin Cancer College Australasia website, with reusable section patterns.
 Author: Skin Cancer College Australasia
-Version: 0.21.0
+Version: 0.22.0
 Requires at least: 6.6
 Tested up to: 6.9
 Requires PHP: 8.1
@@ -1273,6 +1273,85 @@ Text Domain: scca
 }
 .wormiss-section:has(h3 img) p a:hover {
 	opacity: 0.92;
+}
+
+/* Imported "what to expect" style Q&A grids. On iMIS these were a table whose rows paired a round
+   photo with a heading and text, alternating grey bands and orange/teal headings; the import keeps the
+   table but drops that styling, so rebuild it here. Scoped to an imported table that has images in its
+   cells (the photo rows), so plain data tables are left as scrolling tables. */
+.wormiss-section .wp-block-table:has(td img),
+.wormiss-row .wp-block-table:has(td img) {
+	overflow-x: visible;
+}
+.wormiss-section .wp-block-table:has(td img) table,
+.wormiss-row .wp-block-table:has(td img) table {
+	border-collapse: collapse;
+	width: 100%;
+}
+.wormiss-section .wp-block-table:has(td img) tbody,
+.wormiss-row .wp-block-table:has(td img) tbody {
+	display: flex;
+	flex-direction: column;
+	gap: var(--wp--preset--spacing--40, 24px);
+}
+.wormiss-section .wp-block-table:has(td img) tbody tr,
+.wormiss-row .wp-block-table:has(td img) tbody tr {
+	display: flex;
+	align-items: center;
+	gap: var(--wp--preset--spacing--50, 40px);
+	padding: var(--wp--preset--spacing--40, 24px);
+	border-radius: 8px;
+}
+.wormiss-section .wp-block-table:has(td img) tbody td,
+.wormiss-row .wp-block-table:has(td img) tbody td {
+	border: 0;
+	padding: 0;
+}
+.wormiss-section .wp-block-table:has(td img) tbody td:first-child,
+.wormiss-row .wp-block-table:has(td img) tbody td:first-child {
+	flex: 0 0 22%;
+	max-width: 160px;
+}
+.wormiss-section .wp-block-table:has(td img) tbody td:last-child,
+.wormiss-row .wp-block-table:has(td img) tbody td:last-child {
+	flex: 1 1 auto;
+}
+.wormiss-section .wp-block-table:has(td img) tbody td img,
+.wormiss-row .wp-block-table:has(td img) tbody td img {
+	width: 100%;
+	aspect-ratio: 1 / 1;
+	border-radius: 50%;
+	object-fit: cover;
+	object-position: center;
+}
+.wormiss-section .wp-block-table:has(td img) tbody td h3,
+.wormiss-row .wp-block-table:has(td img) tbody td h3 {
+	margin: 0 0 0.4em;
+}
+/* Alternating bands and heading colours, as on the original. */
+.wormiss-section .wp-block-table:has(td img) tbody tr:nth-child(odd),
+.wormiss-row .wp-block-table:has(td img) tbody tr:nth-child(odd) {
+	background: var(--wp--preset--color--grey-light, #f6f6f6);
+}
+.wormiss-section .wp-block-table:has(td img) tbody tr:nth-child(odd) h3,
+.wormiss-row .wp-block-table:has(td img) tbody tr:nth-child(odd) h3 {
+	color: var(--wp--preset--color--orange, #ff772e);
+}
+.wormiss-section .wp-block-table:has(td img) tbody tr:nth-child(even) h3,
+.wormiss-row .wp-block-table:has(td img) tbody tr:nth-child(even) h3 {
+	color: var(--wp--preset--color--scan-teal, #007d8a);
+}
+@media (max-width: 781px) {
+	.wormiss-section .wp-block-table:has(td img) tbody tr,
+	.wormiss-row .wp-block-table:has(td img) tbody tr {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: var(--wp--preset--spacing--30, 16px);
+	}
+	.wormiss-section .wp-block-table:has(td img) tbody td:first-child,
+	.wormiss-row .wp-block-table:has(td img) tbody td:first-child {
+		max-width: 120px;
+	}
 }
 
 /* Imported accordion panels (iMIS accordions arrive as Details blocks). A light card with a
