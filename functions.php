@@ -56,6 +56,26 @@ function scca_enqueue_styles(): void {
 add_action( 'wp_enqueue_scripts', 'scca_enqueue_styles' );
 
 /**
+ * Mark pages imported from the iMIS "Scan Your Skin" site with a body class, so the Scan Your Skin
+ * styling in style.css applies only there and the rest of the site is untouched. The wormiss page
+ * import records each page's iMIS address in the _wormiss_page_url meta; the Scan Your Skin pages
+ * sit under @/ScanYourSkin/.
+ *
+ * @param string[] $classes Body classes.
+ * @return string[]
+ */
+function scca_scan_your_skin_body_class( array $classes ): array {
+	if ( is_page() ) {
+		$url = (string) get_post_meta( get_queried_object_id(), '_wormiss_page_url', true );
+		if ( false !== stripos( $url, 'ScanYourSkin' ) ) {
+			$classes[] = 'scca-scan-your-skin';
+		}
+	}
+	return $classes;
+}
+add_filter( 'body_class', 'scca_scan_your_skin_body_class' );
+
+/**
  * Register the pattern categories the theme's patterns use.
  *
  * @return void
