@@ -1390,17 +1390,14 @@ Text Domain: scca
 /*
  * Scan Your Skin brand. Pages on the "Scan Your Skin" page template carry .is-brand-sys on the
  * header, main and footer. The chrome colours come from the parts' own block attributes (teal
- * bands, white text); these rules rebrand the content area, whose headings and links would
- * otherwise use SCCA purple. Scoped to main so the teal-banded header/footer keep their white text.
+ * bands, white text); here the content area is rebranded by REMAPPING the purple token to teal
+ * within main, rather than overriding headings/links directly. Default headings and links resolve
+ * var(--...--purple) and so turn teal, while components that set their own colour with a different
+ * token — e.g. .scca-banner / .scca-feature-card headings using var(--...--white) on dark bands —
+ * are left untouched and keep their contrast. Scoped to main so the header/footer are unaffected.
  */
-main.is-brand-sys :is(h1, h2, h3, h4, h5, h6):not(.has-text-color) {
-	color: var(--wp--preset--color--scan-teal, #007d8a);
-}
-main.is-brand-sys a:where(:not(.wp-element-button)):not(.has-text-color) {
-	color: var(--wp--preset--color--scan-teal, #007d8a);
-}
-main.is-brand-sys a:where(:not(.wp-element-button)):hover {
-	color: var(--wp--preset--color--orange-dark, #c2410c);
+main.is-brand-sys {
+	--wp--preset--color--purple: #007d8a;
 }
 
 /* The Scan Your Skin footer tagline: large and centred, like the original. */
