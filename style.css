@@ -2,7 +2,7 @@
 Theme Name: SCCA
 Description: Block theme for the Skin Cancer College Australasia website, with reusable section patterns.
 Author: Skin Cancer College Australasia
-Version: 0.19.0
+Version: 0.20.0
 Requires at least: 6.6
 Tested up to: 6.9
 Requires PHP: 8.1
@@ -1183,93 +1183,84 @@ Text Domain: scca
 }
 
 /*
- * Scan Your Skin — the imported consumer microsite (pages under @/ScanYourSkin/). Scoped to
- * .scca-scan-your-skin, which functions.php adds to those pages only, so the main site is untouched.
- * The page import strips the original inline styling, so these rules restore the Scan Your Skin look
- * over the imported block markup: .wormiss-section groups, .wormiss-row columns, the icon lists and
- * the SCAN key-points list. The :has() rules degrade gracefully (plain lists) on old browsers.
+ * Imported iMIS content (Scan Your Skin and other imported pages). The wormiss page import wraps the
+ * page's layout zones in .wormiss-section groups and .wormiss-row columns and strips the original
+ * inline styling, so these rules restore the look over that block markup. They are scoped to the
+ * .wormiss-* classes (which exist only on imported pages) and to the specific content shapes with
+ * :has(), rather than to a page, so no per-page body class is needed; the :has() rules degrade to
+ * plain lists on old browsers.
  */
 
-/* Two-column rows: centre image-and-text pairs. */
-.scca-scan-your-skin .wormiss-row {
+/* Two-column rows: centre an image beside its text. */
+.wormiss-row {
 	align-items: center;
-	gap: var(--wp--preset--spacing--50, 40px);
 }
 
-/* Section bands (the doctor finder and "Did You Know?"). */
-.scca-scan-your-skin .wormiss-section {
-	background: var(--wp--preset--color--grey-light, #f6f6f6);
-	border-radius: 8px;
-	padding: var(--wp--preset--spacing--40, 24px);
-	margin-block: var(--wp--preset--spacing--50, 40px);
-}
-
-/* Headings: teal for the risk / skin-cancer sections, orange for "Did You Know?". */
-.scca-scan-your-skin .wormiss-row h2 {
-	color: var(--wp--preset--color--scan-teal, #007d8a);
-}
-.scca-scan-your-skin .wormiss-section h2 {
-	color: var(--wp--preset--color--orange, #ff772e);
-}
-
-/* The accredited-doctor finder: its logo sits beside the heading. */
-.scca-scan-your-skin .wormiss-section h3 {
-	display: flex;
-	align-items: center;
-	gap: var(--wp--preset--spacing--30, 16px);
-	color: var(--wp--preset--color--orange, #ff772e);
-}
-.scca-scan-your-skin .wormiss-section h3 img {
-	width: 110px;
-	height: auto;
-	flex-shrink: 0;
-}
-
-/* Icon lists ("Are You At Risk?", "Did You Know?"): icon beside the text, no bullet. */
-.scca-scan-your-skin .wp-block-list:has(li > img:first-child) {
+/* Icon lists (a leading icon then text, e.g. "Are You At Risk?", "Did You Know?"): drop the bullet,
+   put the icon beside the text, and tighten the rows. */
+.wormiss-row .wp-block-list:has(> li > img:first-child),
+.wormiss-section .wp-block-list:has(> li > img:first-child) {
+	list-style: none;
 	padding-left: 0;
 }
-.scca-scan-your-skin .wp-block-list li:has(> img:first-child) {
+.wormiss-row .wp-block-list > li:has(> img:first-child),
+.wormiss-section .wp-block-list > li:has(> img:first-child) {
 	display: flex;
-	align-items: flex-start;
-	gap: var(--wp--preset--spacing--30, 16px);
+	align-items: center;
+	gap: 0.6em;
+	margin-bottom: 0.5em;
 	list-style: none;
-	margin-bottom: var(--wp--preset--spacing--30, 16px);
 }
-.scca-scan-your-skin .wp-block-list li > img:first-child {
-	width: 28px;
-	height: 28px;
+.wormiss-row .wp-block-list > li > img:first-child,
+.wormiss-section .wp-block-list > li > img:first-child {
+	width: 22px;
+	height: 22px;
 	flex-shrink: 0;
-	margin-top: 2px;
 }
 
-/* The SCAN key-points list (Sore / Changing / Abnormal / New): a two-up grid. */
-.scca-scan-your-skin .wp-block-list:has(li h3) {
+/* The SCAN key-points list (each item is an <h3> + text): a two-up grid. */
+.wormiss-row .wp-block-list:has(li h3) {
+	list-style: none;
+	padding-left: 0;
 	display: flex;
 	flex-wrap: wrap;
 	gap: var(--wp--preset--spacing--40, 24px);
-	padding-left: 0;
-	list-style: none;
 }
-.scca-scan-your-skin .wp-block-list:has(li h3) > li {
+.wormiss-row .wp-block-list:has(li h3) > li {
 	flex: 1 1 calc(50% - var(--wp--preset--spacing--40, 24px));
 	min-width: 220px;
 	margin: 0;
 }
-.scca-scan-your-skin .wp-block-list:has(li h3) h3 {
+.wormiss-row .wp-block-list:has(li h3) h3 {
 	color: var(--wp--preset--color--scan-teal, #007d8a);
 	margin: 0 0 0.25em;
 }
 @media (max-width: 781px) {
-	.scca-scan-your-skin .wp-block-list:has(li h3) > li {
+	.wormiss-row .wp-block-list:has(li h3) > li {
 		flex-basis: 100%;
 	}
 }
 
-/* Call-to-action links in the finder card and "Did You Know?" render as buttons. */
-.scca-scan-your-skin .wormiss-section p a {
+/* The Accredited Skin Cancer Doctor finder (a .wormiss-section whose heading carries the logo): a
+   light card, the logo beside the heading, and its two links as buttons. */
+.wormiss-section:has(h3 img) {
+	background: var(--wp--preset--color--grey-light, #f6f6f6);
+	border-radius: 8px;
+	padding: var(--wp--preset--spacing--40, 24px);
+}
+.wormiss-section:has(h3 img) h3 {
+	display: flex;
+	align-items: center;
+	gap: var(--wp--preset--spacing--30, 16px);
+}
+.wormiss-section:has(h3 img) h3 img {
+	width: 110px;
+	height: auto;
+	flex-shrink: 0;
+}
+.wormiss-section:has(h3 img) p a {
 	display: inline-block;
-	margin: 0.4em 0.5em 0 0;
+	margin: 0.4em 0.6em 0 0;
 	padding: 0.7em 1.4em;
 	border-radius: 6px;
 	background: var(--wp--preset--color--purple, #442980);
@@ -1277,9 +1268,9 @@ Text Domain: scca
 	font-weight: 600;
 	text-decoration: none;
 }
-.scca-scan-your-skin .wormiss-section p a:nth-of-type(2) {
+.wormiss-section:has(h3 img) p a:nth-of-type(2) {
 	background: var(--wp--preset--color--orange-dark, #c2410c);
 }
-.scca-scan-your-skin .wormiss-section p a:hover {
+.wormiss-section:has(h3 img) p a:hover {
 	opacity: 0.92;
 }
