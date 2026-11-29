@@ -59,6 +59,8 @@ All are under *SCCA sections* in the block inserter:
 | Upcoming events | Heading and a link to the iMIS events calendar |
 | Patient resources | Orange band linking to SCAN your Skin |
 | Testimonials | Three quote cards |
+| Congress hero | Full-width purple banner for Congress pages, with the title and dates (add the Brisbane skyline as the background image) |
+| Congress landing | The Congress landing content: a recap intro, a Save the Date band, three call-to-action cards and image placeholders |
 | Post grid (hidden) | The same news cards with pagination, used by the blog, archive and search templates |
 | Event grid (hidden) | Event cards (image, title, event category, summary, Event details) with pagination, used by the events listing and event category pages |
 
@@ -80,6 +82,15 @@ All are under *SCCA sections* in the block inserter:
 To set it up: give the *Our Board* page the **Board page** template. For each member, add a page with *Our Board* as its **Parent**, the **Board member** template, their photo as the **Featured image**, their role (e.g. President) in the **Excerpt** box, their biography as the page's text, and an **Order** number (1 for the President, 2 for the next, and so on). The member then appears on the Board page by themselves; take them off by unpublishing their page. In the Site Editor the grid's preview lists every page; on the site it lists only the pages under the one shown.
 
 * **Relevant documents** (section pattern): a purple box headed "Relevant documents" with a button per document; change each button's text and link.
+
+## Congress microsite
+
+The Australasian Skin Cancer Congress section has its own chrome, like Scan Your Skin. It uses SCCA's purple and orange (no separate colours), so the content area keeps the usual purple headings.
+
+* **Congress** (page template): a purple hero with the page's title and *Excerpt* over the **Featured image**, then the page's content, between the **Header (Congress)** and **Footer (Congress)** parts. The header has a Register button, search and the Congress menu (Congress, Program, Speakers, Sponsors, Venue, Registration); the footer has Quick Links, contact details, the Acknowledgement of Country and the legal links.
+* **Congress hero** and **Congress landing** (section patterns, under *SCCA sections*): the hero is the purple banner with the title and dates; the landing is the whole home-page content — a recap, a Save the Date band, the three call-to-action cards, and placeholders for the feature image and gallery.
+
+To set it up: create the Congress pages (landing at `/congress/`, then `program`, `speakers`, `sponsors`, `venue`, `registration`, `call-for-speakers` under it) and give each the **Congress** template. On the landing page, insert the **Congress landing** pattern and replace the image placeholders (the dashed tiles) with real photos and a Gallery block. Upload the Congress logo in the header part and the white SCCA logo and Accredited badge in the footer part (both parts have a note where each goes). Point the **Registration** links at the iMIS registration page if registration stays in iMIS. Add the Brisbane skyline as the hero's background image and lower its overlay to let it show.
 
 ## Members' blog (Wormiss)
 
