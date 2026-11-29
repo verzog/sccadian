@@ -2,7 +2,7 @@
 Theme Name: SCCA
 Description: Block theme for the Skin Cancer College Australasia website, with reusable section patterns.
 Author: Skin Cancer College Australasia
-Version: 0.24.0
+Version: 0.25.0
 Requires at least: 6.6
 Tested up to: 6.9
 Requires PHP: 8.1
@@ -1411,4 +1411,21 @@ main.is-brand-sys {
 	margin: 0;
 	font-style: italic;
 	color: var(--wp--preset--color--muted, #5e5a5c);
+}
+
+/*
+ * Scan Your Skin hero: the featured image rendered as a Cover with the page title and excerpt
+ * overlaid. A soft text shadow keeps the white text legible over a light photo, and the excerpt
+ * (the per-page tagline) is held to a readable measure.
+ */
+.scca-sys-hero .wp-block-post-title {
+	margin-bottom: 0.3em;
+}
+.scca-sys-hero .wp-block-post-excerpt {
+	max-width: 42rem;
+	margin-inline: auto;
+}
+.scca-sys-hero .wp-block-post-title,
+.scca-sys-hero .wp-block-post-excerpt {
+	text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
 }
