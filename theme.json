@@ -136,12 +136,15 @@
 	},
 	"templateParts": [
 		{ "name": "header", "title": "Header", "area": "header" },
-		{ "name": "footer", "title": "Footer", "area": "footer" }
+		{ "name": "footer", "title": "Footer", "area": "footer" },
+		{ "name": "header-scan-your-skin", "title": "Header (Scan Your Skin)", "area": "header" },
+		{ "name": "footer-scan-your-skin", "title": "Footer (Scan Your Skin)", "area": "footer" }
 	],
 	"customTemplates": [
 		{ "name": "page-no-title", "title": "Page without title", "postTypes": [ "page" ] },
 		{ "name": "single-no-featured-image", "title": "Story without featured image", "postTypes": [ "post" ] },
 		{ "name": "page-board", "title": "Board page", "postTypes": [ "page" ] },
-		{ "name": "page-board-member", "title": "Board member", "postTypes": [ "page" ] }
+		{ "name": "page-board-member", "title": "Board member", "postTypes": [ "page" ] },
+		{ "name": "page-scan-your-skin", "title": "Scan Your Skin", "postTypes": [ "page" ] }
 	]
 }

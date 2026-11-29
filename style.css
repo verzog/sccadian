@@ -2,7 +2,7 @@
 Theme Name: SCCA
 Description: Block theme for the Skin Cancer College Australasia website, with reusable section patterns.
 Author: Skin Cancer College Australasia
-Version: 0.22.0
+Version: 0.23.0
 Requires at least: 6.6
 Tested up to: 6.9
 Requires PHP: 8.1
@@ -1385,4 +1385,33 @@ Text Domain: scca
 .wormiss-row .wp-block-details[open] summary::after,
 .wormiss-section .wp-block-details[open] summary::after {
 	content: "\2013";
+}
+
+/*
+ * Scan Your Skin brand. Pages on the "Scan Your Skin" page template carry .is-brand-sys on the
+ * header, main and footer. The chrome colours come from the parts' own block attributes (teal
+ * bands, white text); these rules rebrand the content area, whose headings and links would
+ * otherwise use SCCA purple. Scoped to main so the teal-banded header/footer keep their white text.
+ */
+main.is-brand-sys :is(h1, h2, h3, h4, h5, h6):not(.has-text-color) {
+	color: var(--wp--preset--color--scan-teal, #007d8a);
+}
+main.is-brand-sys a:where(:not(.wp-element-button)):not(.has-text-color) {
+	color: var(--wp--preset--color--scan-teal, #007d8a);
+}
+main.is-brand-sys a:where(:not(.wp-element-button)):hover {
+	color: var(--wp--preset--color--orange-dark, #c2410c);
+}
+
+/* The Scan Your Skin footer tagline: large and centred, like the original. */
+.is-brand-sys .scca-sys-tagline {
+	max-width: 48rem;
+	margin-inline: auto;
+}
+
+/* The header logo slot until the Scan Your Skin logo image is set in the Site Editor. */
+.scca-logo-placeholder {
+	margin: 0;
+	font-style: italic;
+	color: var(--wp--preset--color--muted, #5e5a5c);
 }
