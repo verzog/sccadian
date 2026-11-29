@@ -2,7 +2,7 @@
 Theme Name: SCCA
 Description: Block theme for the Skin Cancer College Australasia website, with reusable section patterns.
 Author: Skin Cancer College Australasia
-Version: 0.20.0
+Version: 0.21.0
 Requires at least: 6.6
 Tested up to: 6.9
 Requires PHP: 8.1
@@ -1273,4 +1273,37 @@ Text Domain: scca
 }
 .wormiss-section:has(h3 img) p a:hover {
 	opacity: 0.92;
+}
+
+/* Imported accordion panels (iMIS accordions arrive as Details blocks). A light card with a
+   clickable purple summary and a +/- marker, matching the blog FAQ idiom. */
+.wormiss-row .wp-block-details,
+.wormiss-section .wp-block-details {
+	border: 1px solid var(--wp--preset--color--border, #dfdfdf);
+	border-radius: 6px;
+	padding: 0.5em 1.1em;
+	margin-bottom: 0.6em;
+}
+.wormiss-row .wp-block-details summary,
+.wormiss-section .wp-block-details summary {
+	display: flex;
+	justify-content: space-between;
+	gap: var(--wp--preset--spacing--30, 16px);
+	color: var(--wp--preset--color--purple, #442980);
+	font-weight: 600;
+	list-style: none;
+	cursor: pointer;
+}
+.wormiss-row .wp-block-details summary::-webkit-details-marker,
+.wormiss-section .wp-block-details summary::-webkit-details-marker {
+	display: none;
+}
+.wormiss-row .wp-block-details summary::after,
+.wormiss-section .wp-block-details summary::after {
+	content: "+";
+	font-weight: 700;
+}
+.wormiss-row .wp-block-details[open] summary::after,
+.wormiss-section .wp-block-details[open] summary::after {
+	content: "\2013";
 }
