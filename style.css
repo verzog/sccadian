@@ -1414,21 +1414,6 @@ main.is-brand-sys {
 }
 
 /*
- * Per-brand logo. Each brand header (Scan Your Skin, Congress) holds its own Image block with this
- * class, so each brand's logo is stored in that header part and stays independent. It is deliberately
- * NOT the Site Logo block: that renders one site-wide logo, so using it in a brand header would
- * change every header at once. Hold the uploaded logo to a masthead height.
- */
-.scca-brand-logo {
-	margin: 0;
-}
-
-.scca-brand-logo img {
-	max-height: 64px;
-	width: auto;
-}
-
-/*
  * Scan Your Skin hero: the featured image rendered as a Cover with the page title and excerpt
  * overlaid. The title and tagline are forced white with a strong shadow here, not left to the
  * blocks' own colour, so they stay legible over any photo whatever the Cover's overlay opacity or
