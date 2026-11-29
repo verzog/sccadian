@@ -2,7 +2,7 @@
 Theme Name: SCCA
 Description: Block theme for the Skin Cancer College Australasia website, with reusable section patterns.
 Author: Skin Cancer College Australasia
-Version: 0.26.0
+Version: 0.27.0
 Requires at least: 6.6
 Tested up to: 6.9
 Requires PHP: 8.1
@@ -1433,4 +1433,73 @@ main.is-brand-sys {
 .scca-sys-hero .wp-block-post-excerpt__excerpt {
 	color: var(--wp--preset--color--white, #ffffff);
 	text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6), 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+/*
+ * Congress brand. Pages on the "Congress" page template, and the Congress parts, carry
+ * .is-brand-congress. The Australasian Skin Cancer Congress uses SCCA's own purple and orange, so
+ * unlike Scan Your Skin there is no token remap — the content area keeps the default purple
+ * headings and links. These rules cover only the Congress-specific pieces: the purple hero, the
+ * Save the Date stamp with its gold tagline, and the call-to-action cards.
+ */
+
+/* Congress hero: title and dates overlaid on the purple band (a photo background may be added). */
+.scca-congress-hero .wp-block-post-title,
+.scca-congress-hero .wp-block-post-title a,
+.scca-congress-hero .wp-block-post-excerpt,
+.scca-congress-hero .wp-block-post-excerpt a,
+.scca-congress-hero .wp-block-post-excerpt__excerpt {
+	color: var(--wp--preset--color--white, #ffffff);
+	text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6), 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+.scca-congress-hero .scca-congress-kicker {
+	margin-bottom: 0.2em;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+}
+
+.scca-congress-hero .scca-congress-dates {
+	margin-top: 0.4em;
+}
+
+/* The Save the Date stamp: a purple tile with a gold tagline, standing in for the photo collage. */
+.scca-congress-gold {
+	font-style: italic;
+	font-weight: 700;
+}
+
+.scca-congress-stamp .wp-block-heading {
+	margin: 0;
+}
+
+/* Call-to-action cards: purple tiles that lift on hover, like the original Congress homepage. */
+.scca-congress-cta-card {
+	border-radius: 7px;
+	transition: transform 0.2s ease-in-out;
+}
+
+.scca-congress-cta-card:hover {
+	transform: translateY(-0.5rem);
+}
+
+/*
+ * Image placeholder tiles. They mark where a photo or gallery goes until one is set in the editor;
+ * the dashed outline and muted label make the empty slot obvious without shipping a stray image.
+ */
+.scca-media-placeholder {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 18rem;
+	padding: var(--wp--preset--spacing--40, 24px);
+	border: 2px dashed var(--wp--preset--color--border, #dfdfdf);
+	border-radius: 7px;
+	background: var(--wp--preset--color--grey-light, #f6f6f6);
+	color: var(--wp--preset--color--muted, #5e5a5c);
+	font-style: italic;
+}
+
+.scca-media-placeholder--feature {
+	min-height: 26rem;
 }
