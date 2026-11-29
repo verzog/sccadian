@@ -21,6 +21,7 @@
 				{ "slug": "accent", "name": "Accent orange (buttons, accessible)", "color": "#C2410C" },
 				{ "slug": "orange", "name": "SCCA orange", "color": "#FF772E" },
 				{ "slug": "orange-dark", "name": "Orange (accessible on white text)", "color": "#C2410C" },
+				{ "slug": "scan-teal", "name": "Scan Your Skin teal", "color": "#007D8A" },
 				{ "slug": "lavender", "name": "Lavender", "color": "#EEE8F7" },
 				{ "slug": "grey-light", "name": "Light grey", "color": "#F6F6F6" },
 				{ "slug": "border", "name": "Border grey", "color": "#DFDFDF" },
