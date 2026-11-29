@@ -2,7 +2,7 @@
 Theme Name: SCCA
 Description: Block theme for the Skin Cancer College Australasia website, with reusable section patterns.
 Author: Skin Cancer College Australasia
-Version: 0.27.0
+Version: 0.28.0
 Requires at least: 6.6
 Tested up to: 6.9
 Requires PHP: 8.1
@@ -1411,6 +1411,21 @@ main.is-brand-sys {
 	margin: 0;
 	font-style: italic;
 	color: var(--wp--preset--color--muted, #5e5a5c);
+}
+
+/*
+ * Per-brand logo. Each brand header (Scan Your Skin, Congress) holds its own Image block with this
+ * class, so each brand's logo is stored in that header part and stays independent. It is deliberately
+ * NOT the Site Logo block: that renders one site-wide logo, so using it in a brand header would
+ * change every header at once. Hold the uploaded logo to a masthead height.
+ */
+.scca-brand-logo {
+	margin: 0;
+}
+
+.scca-brand-logo img {
+	max-height: 64px;
+	width: auto;
 }
 
 /*
