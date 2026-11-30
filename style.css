@@ -2,7 +2,7 @@
 Theme Name: SCCA
 Description: Block theme for the Skin Cancer College Australasia website, with reusable section patterns.
 Author: Skin Cancer College Australasia
-Version: 0.28.0
+Version: 0.29.0
 Requires at least: 6.6
 Tested up to: 6.9
 Requires PHP: 8.1
@@ -1502,4 +1502,34 @@ main.is-brand-sys {
 
 .scca-media-placeholder--feature {
 	min-height: 26rem;
+}
+
+/*
+ * Split banner: a full-width two-up title banner — a coloured text panel beside a photo that fills
+ * the other half. The halves meet edge to edge (no column gap) and stretch to the same height; on
+ * phones the columns stack, so the photo sits above the text. The text panel gets its own padding
+ * because columns have none, and the Cover fills the height of its half.
+ */
+.scca-split-banner {
+	margin-top: 0;
+	margin-bottom: 0;
+}
+
+.scca-split-banner__text {
+	padding: var(--wp--preset--spacing--60) var(--wp--preset--spacing--50);
+}
+
+.scca-split-banner__kicker {
+	margin-bottom: 0.4rem;
+	text-transform: uppercase;
+	letter-spacing: 0.1em;
+	font-weight: 600;
+}
+
+.scca-split-banner__media {
+	flex-basis: 0;
+}
+
+.scca-split-banner__media .scca-split-banner__cover {
+	height: 100%;
 }
