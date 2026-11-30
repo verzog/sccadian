@@ -109,8 +109,8 @@
 <!-- /wp:column -->
 
 <!-- wp:column {"verticalAlignment":"center","width":"50%"} -->
-<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:50%"><!-- wp:heading {"textColor":"orange"} -->
-<h2 class="wp-block-heading has-orange-color has-text-color">Did You Know?</h2>
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:50%"><!-- wp:heading {"textColor":"orange-dark"} -->
+<h2 class="wp-block-heading has-orange-dark-color has-text-color">Did You Know?</h2>
 <!-- /wp:heading -->
 
 <!-- wp:list -->
@@ -173,16 +173,16 @@
 
 <!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column -->
-<div class="wp-block-column"><!-- wp:heading {"level":3,"textColor":"orange"} -->
-<h3 class="wp-block-heading has-orange-color has-text-color">Sore</h3>
+<div class="wp-block-column"><!-- wp:heading {"level":3,"textColor":"orange-dark"} -->
+<h3 class="wp-block-heading has-orange-dark-color has-text-color">Sore</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
 <p>A spot which is sore (scaly, itchy, bleeding, tender) and doesn't heal within 6 weeks.</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"textColor":"orange"} -->
-<h3 class="wp-block-heading has-orange-color has-text-color">Abnormal</h3>
+<!-- wp:heading {"level":3,"textColor":"orange-dark"} -->
+<h3 class="wp-block-heading has-orange-dark-color has-text-color">Abnormal</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
@@ -191,16 +191,16 @@
 <!-- /wp:column -->
 
 <!-- wp:column -->
-<div class="wp-block-column"><!-- wp:heading {"level":3,"textColor":"orange"} -->
-<h3 class="wp-block-heading has-orange-color has-text-color">Changing</h3>
+<div class="wp-block-column"><!-- wp:heading {"level":3,"textColor":"orange-dark"} -->
+<h3 class="wp-block-heading has-orange-dark-color has-text-color">Changing</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
 <p>Changing in size, shape, colour or texture.</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":3,"textColor":"orange"} -->
-<h3 class="wp-block-heading has-orange-color has-text-color">New</h3>
+<!-- wp:heading {"level":3,"textColor":"orange-dark"} -->
+<h3 class="wp-block-heading has-orange-dark-color has-text-color">New</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
@@ -231,8 +231,8 @@
 <!-- /wp:column -->
 
 <!-- wp:column {"verticalAlignment":"center","width":"55%"} -->
-<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:55%"><!-- wp:heading {"textColor":"orange"} -->
-<h2 class="wp-block-heading has-orange-color has-text-color">What Should I know about Skin Cancer?</h2>
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:55%"><!-- wp:heading {"textColor":"orange-dark"} -->
+<h2 class="wp-block-heading has-orange-dark-color has-text-color">What Should I know about Skin Cancer?</h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
