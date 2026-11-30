@@ -28,12 +28,12 @@
 ?>
 <!-- wp:columns {"align":"full","className":"scca-split-banner","style":{"spacing":{"blockGap":"0"}}} -->
 <div class="wp-block-columns alignfull scca-split-banner"><!-- wp:column {"backgroundColor":"purple","className":"scca-split-banner__text"} -->
-<div class="wp-block-column has-purple-background-color has-background scca-split-banner__text"><!-- wp:paragraph {"className":"scca-split-banner__kicker","textColor":"orange","fontSize":"small"} -->
-<p class="scca-split-banner__kicker has-orange-color has-text-color has-small-font-size">SCCA</p>
+<div class="wp-block-column has-purple-background-color has-background scca-split-banner__text"><!-- wp:paragraph {"className":"scca-split-banner__kicker","fontSize":"small"} -->
+<p class="scca-split-banner__kicker has-small-font-size">SCCA</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":1,"textColor":"white","fontSize":"xx-large"} -->
-<h1 class="wp-block-heading has-white-color has-text-color has-xx-large-font-size">Course Education Pathway</h1>
+<!-- wp:heading {"level":1,"fontSize":"xx-large"} -->
+<h1 class="wp-block-heading has-xx-large-font-size">Course Education Pathway</h1>
 <!-- /wp:heading --></div>
 <!-- /wp:column -->
 

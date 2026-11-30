@@ -1524,11 +1524,23 @@ main.is-brand-sys {
 	padding: var(--wp--preset--spacing--60) var(--wp--preset--spacing--50);
 }
 
+/*
+ * Colour the banner text here, in the theme's own stylesheet, with hard-coded fallbacks — not only
+ * through the block's has-*-color classes. Those WordPress colour utilities can be stripped by a
+ * "remove unused CSS" optimiser on the front end, which would leave the label and heading in the
+ * dark body colour, invisible on the purple panel. These rules keep them legible regardless; a
+ * colour set on the block in the editor still overrides them.
+ */
 .scca-split-banner__kicker {
 	margin-bottom: 0.4rem;
+	color: var(--wp--preset--color--orange, #ff772e);
 	text-transform: uppercase;
 	letter-spacing: 0.1em;
 	font-weight: 600;
+}
+
+.scca-split-banner__text .wp-block-heading {
+	color: var(--wp--preset--color--white, #ffffff);
 }
 
 .scca-split-banner__media {
