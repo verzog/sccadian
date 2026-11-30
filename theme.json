@@ -149,6 +149,7 @@
 		{ "name": "page-board", "title": "Board page", "postTypes": [ "page" ] },
 		{ "name": "page-board-member", "title": "Board member", "postTypes": [ "page" ] },
 		{ "name": "page-scan-your-skin", "title": "Scan Your Skin", "postTypes": [ "page" ] },
-		{ "name": "page-congress", "title": "Congress", "postTypes": [ "page" ] }
+		{ "name": "page-congress", "title": "Congress", "postTypes": [ "page" ] },
+		{ "name": "page-course", "title": "Course", "postTypes": [ "page" ] }
 	]
 }
