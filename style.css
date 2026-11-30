@@ -1507,8 +1507,10 @@ main.is-brand-sys {
 /*
  * Split banner: a full-width two-up title banner — a coloured text panel beside a photo that fills
  * the other half. The halves meet edge to edge (no column gap) and stretch to the same height; on
- * phones the columns stack, so the photo sits above the text. The text panel gets its own padding
- * because columns have none, and the Cover fills the height of its half.
+ * phones the columns stack in order, so the text panel comes first, then the photo. The text panel
+ * is a flex column so its content centres vertically while the panel itself fills the full height
+ * (it is not vertically aligned as a column, which would centre the whole purple panel and leave
+ * strips above and below). It gets its own padding because columns have none.
  */
 .scca-split-banner {
 	margin-top: 0;
@@ -1516,6 +1518,9 @@ main.is-brand-sys {
 }
 
 .scca-split-banner__text {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
 	padding: var(--wp--preset--spacing--60) var(--wp--preset--spacing--50);
 }
 

@@ -27,8 +27,8 @@
 
 ?>
 <!-- wp:columns {"align":"full","className":"scca-split-banner","style":{"spacing":{"blockGap":"0"}}} -->
-<div class="wp-block-columns alignfull scca-split-banner"><!-- wp:column {"verticalAlignment":"center","backgroundColor":"purple","className":"scca-split-banner__text"} -->
-<div class="wp-block-column is-vertically-aligned-center has-purple-background-color has-background scca-split-banner__text"><!-- wp:paragraph {"className":"scca-split-banner__kicker","textColor":"orange","fontSize":"small"} -->
+<div class="wp-block-columns alignfull scca-split-banner"><!-- wp:column {"backgroundColor":"purple","className":"scca-split-banner__text"} -->
+<div class="wp-block-column has-purple-background-color has-background scca-split-banner__text"><!-- wp:paragraph {"className":"scca-split-banner__kicker","textColor":"orange","fontSize":"small"} -->
 <p class="scca-split-banner__kicker has-orange-color has-text-color has-small-font-size">SCCA</p>
 <!-- /wp:paragraph -->
 
