@@ -2,7 +2,7 @@
 Theme Name: SCCA
 Description: Block theme for the Skin Cancer College Australasia website, with reusable section patterns.
 Author: Skin Cancer College Australasia
-Version: 0.29.0
+Version: 0.30.0
 Requires at least: 6.6
 Tested up to: 6.9
 Requires PHP: 8.1
@@ -1537,4 +1537,35 @@ main.is-brand-sys {
 
 .scca-split-banner__media .scca-split-banner__cover {
 	height: 100%;
+}
+
+/*
+ * Scan Your Skin landing. The locate bar is a white card that floats over the foot of the hero;
+ * here it is a padded, shadowed card at the top of the body. The SCAN wordmark is the large orange
+ * logotype with its Sore/Changing/Abnormal/New line beneath, standing in for the SCAN logo image.
+ */
+.scca-sys-locatebar-band {
+	padding-top: var(--wp--preset--spacing--40);
+	padding-bottom: var(--wp--preset--spacing--40);
+}
+
+.scca-sys-locatebar {
+	padding: var(--wp--preset--spacing--40) var(--wp--preset--spacing--50);
+	border-radius: 10px;
+	background: var(--wp--preset--color--white, #ffffff);
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.scca-sys-scanmark {
+	margin-bottom: 0;
+	font-weight: 800;
+	letter-spacing: 0.02em;
+	line-height: 1;
+}
+
+.scca-sys-scanmark-sub {
+	margin-top: 0.3rem;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	font-weight: 600;
 }
