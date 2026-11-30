@@ -61,6 +61,7 @@ All are under *SCCA sections* in the block inserter:
 | Testimonials | Three quote cards |
 | Congress hero | Full-width purple banner for Congress pages, with the title and dates (add the Brisbane skyline as the background image) |
 | Congress landing | The Congress landing content: a recap intro, a Save the Date band, three call-to-action cards and image placeholders |
+| Split banner | Full-width title banner: a purple panel with a small label and heading beside a photo that fills the other half (set the photo as the Cover background) |
 | Post grid (hidden) | The same news cards with pagination, used by the blog, archive and search templates |
 | Event grid (hidden) | Event cards (image, title, event category, summary, Event details) with pagination, used by the events listing and event category pages |
 
