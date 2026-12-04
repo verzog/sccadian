@@ -63,6 +63,7 @@ All are under *SCCA sections* in the block inserter:
 | Congress landing | The Congress landing content: a recap intro, a Save the Date band, three call-to-action cards and image placeholders |
 | Split banner | Full-width title banner: a purple panel with a small label and heading beside a photo that fills the other half (set the photo as the Cover background) |
 | Scan Your Skin landing | The Scan Your Skin home-page body (teal brand): the Accredited Doctor locate bar, "Are You At Risk?", "Did You Know?" (video + stats), the SCAN checklist and "What Should I Know?" |
+| Course page | The body of a course page (used with the Course template): introduction + Course Information box, Features, Entry Requirements, intakes, dates, fees, CPD, a three-week timeline, testimonials and FAQs |
 | Post grid (hidden) | The same news cards with pagination, used by the blog, archive and search templates |
 | Event grid (hidden) | Event cards (image, title, event category, summary, Event details) with pagination, used by the events listing and event category pages |
 
@@ -99,6 +100,15 @@ To set it up: create the Congress pages (landing at `/congress/`, then `program`
 Set each brand's logo with an **Image block** in that brand's header — **Header (Congress)** or **Header (Scan Your Skin)**. In the Site Editor, open the header part, select the logo note, replace it with an **Image** block (the + button → Image → upload), and upload that brand's logo. The image is stored in that header part only, so the brands stay independent.
 
 Do **not** put the brand logo in a **Site Logo** block. The Site Logo is a single, site-wide setting (WordPress's `custom_logo`), so setting it in one header changes it in *every* header that uses it — the main SCCA header included. The main **Header** uses the Site Logo on purpose (it is the primary site brand); the Scan Your Skin and Congress headers deliberately do not, which is what keeps their logos separate. If a brand header is already showing the wrong (shared) logo, open that header part in the Site Editor, remove the Site Logo block, and add an Image block instead. If you had edited the part before this fix, use the part's three-dot menu → **Clear customizations** first so it picks up the current theme version.
+
+## Course pages
+
+A **course** is an information page (a traditional education offering, unlike a one- or two-day event). It is a standalone WordPress page that **links out to the matching iMIS event** for the actual enrolment and management — the course page itself does not run the enrolment.
+
+* **Course** (page template): a purple hero with the course level (the page's **Excerpt**, e.g. *Essential Course*), the title and a *Ready to learn more* button over the **Featured image**, then the page's content, between the usual header and footer.
+* **Course page** (section pattern, under *SCCA sections*): the whole body — an introduction beside the **Course Information** box (jump links + *Register Now* / *Submit Course Enquiry*), then Features, Entry Requirements, Upcoming Course Intakes, Course Dates, Course Fees and CPD, the three-week **Course Timeline**, testimonials and the FAQ accordion. The hero, Course Information box and week cards are coloured in the theme's stylesheet, so they stay legible even if a *remove unused CSS* optimiser is active.
+
+To set it up: create the course page, give it the **Course** template, set the **Excerpt** to the course level and a **Featured image**, then insert the **Course page** pattern and fill it in. For **Upcoming Course Intakes**, replace the placeholder with the Wormiss **Open events** block set to this course's event category, and point **Register Now** (and the intakes' Register buttons) at the matching iMIS event, so the live enrolment stays in iMIS.
 
 ## Members' blog (Wormiss)
 
