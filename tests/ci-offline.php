@@ -46,7 +46,21 @@ add_filter(
 		unset( $args );
 		$host = (string) wp_parse_url( $url, PHP_URL_HOST );
 		if ( 'wordpress.org' === $host || str_ends_with( $host, '.wordpress.org' ) ) {
-			return new WP_Error( 'scca_ci_offline', 'wordpress.org is not contacted in CI.' );
+			// Return an empty success, not a WP_Error. When an https update request (such
+			// as wp_update_themes()) comes back as an error, WordPress core logs an
+			// E_USER_WARNING ("could not establish a secure connection to WordPress.org"),
+			// which fails the empty-debug.log CI check. An empty 200 body decodes to no
+			// updates and stays silent, on every WordPress version and code path.
+			return array(
+				'headers'       => array(),
+				'body'          => '',
+				'response'      => array(
+					'code'    => 200,
+					'message' => 'OK',
+				),
+				'cookies'       => array(),
+				'http_response' => null,
+			);
 		}
 		return $pre;
 	},
