@@ -18,7 +18,7 @@
  * Title: Scan Your Skin hero
  * Slug: scca/scan-your-skin-hero
  * Categories: scca
- * Description: Full-width banner for the Scan Your Skin pages. Ships as a teal band with the tagline; add the banner image as the Cover background and lower the overlay opacity to let the photo show.
+ * Description: Full-width banner for the Scan Your Skin pages. Ships as a teal band with the tagline and two call-to-action buttons (risk tool and locate a doctor); add the banner image as the Cover background and lower the overlay opacity to let the photo show.
  *
  * @package    scca
  * @copyright  © Skin Cancer College Australasia
@@ -29,5 +29,15 @@
 <!-- wp:cover {"overlayColor":"scan-teal","isUserOverlayColor":true,"dimRatio":100,"minHeight":440,"align":"full","className":"scca-scan-hero","layout":{"type":"constrained"}} -->
 <div class="wp-block-cover alignfull scca-scan-hero" style="min-height:440px"><span aria-hidden="true" class="wp-block-cover__background has-scan-teal-background-color has-background-dim-100 has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:heading {"level":1,"textColor":"white","fontSize":"xx-large"} -->
 <h1 class="wp-block-heading has-white-color has-text-color has-xx-large-font-size">Together with sun protection – early detection is your best defence against skin cancer.</h1>
-<!-- /wp:heading --></div></div>
+<!-- /wp:heading -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"accent"} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-accent-background-color has-background wp-element-button" href="/risk-prediction-tool/">Find out if you're at risk</a></div>
+<!-- /wp:button -->
+
+<!-- wp:button {"backgroundColor":"purple"} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-purple-background-color has-background wp-element-button" href="/locate-a-doctor/">Locate a Doctor</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div></div>
 <!-- /wp:cover -->
