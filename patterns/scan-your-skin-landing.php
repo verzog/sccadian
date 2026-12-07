@@ -18,7 +18,7 @@
  * Title: Scan Your Skin landing
  * Slug: scca/scan-your-skin-landing
  * Categories: scca
- * Description: The Scan Your Skin home-page content below the hero: the Accredited Doctor locate bar, "Are You At Risk?", "Did You Know?" (video and statistics), the SCAN checklist, and "What Should I Know?". Image and video slots are placeholders. Use it on a page with the Scan Your Skin template.
+ * Description: The Scan Your Skin home-page content below the hero: an Order SCAN Brochures button, "Are You At Risk?", "Did You Know?" (video and statistics), the SCAN checklist, and "What Should I Know?" (with a Risk Prediction Tool button). Image and video slots are placeholders. Use it on a page with the Scan Your Skin template.
  *
  * @package    scca
  * @copyright  © Skin Cancer College Australasia
@@ -26,36 +26,16 @@
  */
 
 ?>
-<!-- wp:group {"align":"full","className":"scca-section scca-sys-locatebar-band","layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull scca-section scca-sys-locatebar-band"><!-- wp:group {"className":"scca-sys-locatebar","layout":{"type":"constrained"}} -->
-<div class="wp-block-group scca-sys-locatebar"><!-- wp:columns {"verticalAlignment":"center"} -->
-<div class="wp-block-columns are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center","width":"20%"} -->
-<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:20%"><!-- wp:group {"className":"scca-media-placeholder","layout":{"type":"constrained"}} -->
-<div class="wp-block-group scca-media-placeholder"><!-- wp:paragraph {"align":"center"} -->
-<p class="has-text-align-center">[Accredited Skin Cancer Doctor badge]</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group --></div>
-<!-- /wp:column -->
+<!-- wp:group {"align":"full","className":"scca-section","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull scca-section"><!-- wp:paragraph {"align":"center"} -->
+<p class="has-text-align-center">[Link the button below to the current SCAN Brochure order-form PDF. The previous link (a June 2023 form on the old host) is out of date — upload the current form to the Media Library and point the button at it.]</p>
+<!-- /wp:paragraph -->
 
-<!-- wp:column {"verticalAlignment":"center","width":"50%"} -->
-<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:50%"><!-- wp:paragraph {"textColor":"purple","fontSize":"large"} -->
-<p class="has-purple-color has-text-color has-large-font-size">Find your nearest Accredited Skin Cancer Doctor from our directory of over 730 proven practitioners.</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:column -->
-
-<!-- wp:column {"verticalAlignment":"center","width":"30%"} -->
-<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:30%"><!-- wp:buttons {"layout":{"type":"flex","orientation":"vertical"}} -->
-<div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"purple"} -->
-<div class="wp-block-button"><a class="wp-block-button__link has-purple-background-color has-background wp-element-button" href="/scan-locate-a-doctor-au/">Locate a Doctor in Australia</a></div>
-<!-- /wp:button -->
-
-<!-- wp:button {"backgroundColor":"accent"} -->
-<div class="wp-block-button"><a class="wp-block-button__link has-accent-background-color has-background wp-element-button" href="/scan-locate-a-doctor-nz/">Locate a Doctor in New Zealand</a></div>
+<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
+<div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"accent"} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-accent-background-color has-background wp-element-button" href="#">Order SCAN Brochures here</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
-<!-- /wp:column --></div>
-<!-- /wp:columns --></div>
-<!-- /wp:group --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"align":"full","className":"scca-section","layout":{"type":"constrained"}} -->
@@ -241,7 +221,13 @@
 
 <!-- wp:paragraph -->
 <p>It's your doctor's job to diagnose skin cancer, but you will know better than anyone else if something on your skin is Sore, Changing, Abnormal or New. Remember – together with sun protection, early detection is your best defence against skin cancer.</p>
-<!-- /wp:paragraph --></div>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"accent"} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-accent-background-color has-background wp-element-button" href="/risk-prediction-tool/">Risk Prediction Tool</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></div>
 <!-- /wp:group -->
