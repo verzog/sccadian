@@ -77,6 +77,10 @@ function scca_register_pattern_category(): void {
 		'scca-layouts',
 		[ 'label' => __( 'SCCA layouts (12-column grid)', 'scca' ) ]
 	);
+	register_block_pattern_category(
+		'scca-page-layouts',
+		[ 'label' => __( 'SCCA page starters', 'scca' ) ]
+	);
 }
 add_action( 'init', 'scca_register_pattern_category' );
 

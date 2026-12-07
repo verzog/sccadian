@@ -166,6 +166,8 @@ jobs:
           for f in scca/patterns/*.php; do
             # Patterns built on Wormiss blocks need the plugin, which this site does not have.
             grep -q '<!-- wp:wormiss/' "$f" && continue
+            # Page starters are registered for pages, so they do not expand in this post showcase.
+            grep -q 'Post Types: page' "$f" && continue
             content="$content<!-- wp:pattern {\"slug\":\"scca/$(basename "$f" .php)\"} /-->"
           done
           # The column layouts (administrators only, so not by slug): their markup as it is.
